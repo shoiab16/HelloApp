@@ -1,19 +1,22 @@
 /*
-* HelloApp - UC-3
+*HelloApp UC-4
 *
-* @author Shoiab
-* @version 3.O
+*@author Shoiab
+*@version 4.0 
 *
 */
+
 public class HelloApp {
-    
     public static void main(String[] args) {
-        // Default name
         String name = "World";
 
-        // Check if a name is provided as a command-line argument
-        if (args.length > 0) {
-            name = args[0]; // Use the provided name
+        StringBuilder nameBuilder = new StringBuilder();
+        for (int i = 0; i < args.length; i++) {
+            nameBuilder.append(args[i]);
+            if (i < args.length - 1) {
+                nameBuilder.append(", ");
+            }
+            name = nameBuilder.toString();
         }
 
         System.out.println("Hello, " + name + "!");
