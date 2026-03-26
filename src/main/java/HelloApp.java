@@ -1,12 +1,14 @@
 /*
-* HelloApp - UC-1
+* HelloApp - UC-2
 *
 * @author Shoiab
 * @version 1.O
 *
 */
 public class HelloApp {
+    
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+        String name = args[0];
+        System.out.println("Hello, " + name + "!");
     }
 }
